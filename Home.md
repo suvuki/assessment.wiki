@@ -11,4 +11,5 @@ JSなので...
 _TEST_
 
 ### 診断結果
-[こちら] (Results)
+
+[link](Results)
